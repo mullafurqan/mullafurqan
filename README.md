@@ -96,11 +96,6 @@ Academic software development project.
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mullafurqan&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mullafurqan&layout=compact&theme=tokyonight)
 
 ---
 
