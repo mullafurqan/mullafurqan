@@ -96,9 +96,6 @@ Academic software development project.
 
 ---
 
-
----
-
 ## 🤝 Connect With Me
 
 - 💻 GitHub: [mullafurqan](https://github.com/mullafurqan)
