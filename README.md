@@ -24,6 +24,7 @@ Currently gaining hands-on industry experience as a **DevOps Intern at QSpiders*
 
 **☁️ Cloud Computing**
 - Amazon Web Services (AWS)
+- Microsoft Azure
 - EC2, S3, IAM, VPC
 - CloudWatch
 
