@@ -1,124 +1,84 @@
-# Hi 👋, I'm Furqan Mulla
+\# Hi 👋, I'm Furqan Mulla
 
-### 🚀 DevOps & Cloud Engineer | AWS | Linux | Docker | Kubernetes | CI/CD
+🚀 \*\*DevOps & Cloud Enthusiast | Computer Science Engineering Student\*\* &#x20;
+💻 Passionate about automation, cloud technologies, and building scalable systems.
 
-I'm a Computer Science Engineering graduate passionate about Cloud Computing, DevOps, Infrastructure Automation, and building scalable systems.
+\---
 
-Currently gaining hands-on industry experience as a **DevOps Intern at QSpiders**, with previous experience as an **AWS Cloud Intern at F13 Technologies**.
+\## 👨‍💻 About Me
 
----
+\- 🎓 Computer Science Engineering student &#x20;
+\- ☁️ Interested in \*\*DevOps, Cloud Computing, and Infrastructure as Code\*\* &#x20;
+\- 🛠️ Hands-on experience with Linux, Git, Docker, AWS, CI/CD, and Terraform &#x20;
+\- 📚 Constantly learning and improving my technical skills &#x20;
+\- 🎯 Aspiring DevOps / Cloud Engineer &#x20;
 
-## 👨‍💻 About Me
+\---
 
-- 🎓 Bachelor's Degree in Computer Science Engineering (VTU) – CGPA: 8.8
-- ☁️ Focused on Cloud Computing and DevOps Engineering.
-- 💼 Currently working as a DevOps Intern at QSpiders.
-- 🌩️ Previous experience as an AWS Cloud Intern at F13 Technologies.
-- 🐧 Hands-on experience with Linux, Docker, Git, AWS, and CI/CD.
-- ⚙️ Interested in Infrastructure as Code, Containerization, and Automation.
-- 🎯 Aspiring to grow as a Cloud & DevOps Engineer.
+\## 🧰 Tech Stack
 
----
+\*\*Operating Systems\*\* &#x20;
+\- Linux (Ubuntu)
 
-## 🧰 Technical Skills
+\*\*Version Control\*\* &#x20;
+\- Git, GitHub
 
-**☁️ Cloud Computing**
-- Amazon Web Services (AWS)
-- EC2, S3, IAM, VPC
-- CloudWatch
+\*\*Cloud & DevOps\*\* &#x20;
+\- AWS &#x20;
+\- Docker &#x20;
+\- Kubernetes (Basics) &#x20;
+\- Terraform &#x20;
+\- CI/CD (GitHub Actions)
 
-**🐧 Operating Systems**
-- Linux (Ubuntu)
-- Windows
+\*\*Programming & Scripting\*\* &#x20;
+\- Python &#x20;
+\- Bash &#x20;
 
-**🐳 Containers & Orchestration**
-- Docker
-- Kubernetes
+\---
 
-**⚙️ DevOps & Automation**
-- CI/CD Pipelines
-- GitHub Actions
-- Jenkins
-- Terraform
+\## 📂 Featured Projects
 
-**🔧 Version Control**
-- Git
-- GitHub
+\- 🔹 \*\*Event Management System\*\* &#x20;
+&#x20; [https://github.com/mullafurqan/Event-Management-.git](https://github.com/mullafurqan/Event-Management-.git) &#x20;
 
-**💻 Programming & Scripting**
-- Python
-- Bash
+\- 🔹 \*\*DevOps Intern – Elevate Labs\*\* &#x20;
+&#x20; Consolidated DevOps internship tasks with full commit history preserved &#x20;
+&#x20; [https://github.com/mullafurqan/Devops-Intern-Elevatelabs.git](https://github.com/mullafurqan/Devops-Intern-Elevatelabs.git) &#x20;
 
----
+\- 🔹 \*\*Capstone Project\*\* &#x20;
+&#x20; Academic capstone project showcasing end-to-end development &#x20;
+&#x20; [https://github.com/mullafurqan/Capstone_project.git](https://github.com/mullafurqan/Capstone_project.git) &#x20;
 
-## 📂 Featured Projects
+\- 🔹 \*\*CI/CD Pipeline with GitHub Actions & Docker\*\* &#x20;
+&#x20; Automated CI/CD pipeline using GitHub Actions and Docker &#x20;
+&#x20; [https://github.com/mullafurqan/CI-CD-Pipeline-with-GitHub-Actions-Docker.git](https://github.com/mullafurqan/CI-CD-Pipeline-with-GitHub-Actions-Docker.git) &#x20;
 
-🔹 **CI/CD Pipeline with GitHub Actions & Docker**
+\---
 
-Automated CI/CD workflow using GitHub Actions and Docker.
+\## 📈 What I'm Currently Learning
 
-🔗 [View Project](https://github.com/mullafurqan/CI-CD-Pipeline-with-GitHub-Actions-Docker)
+\- Advanced AWS services &#x20;
+\- Kubernetes & container orchestration &#x20;
+\- CI/CD pipelines with GitHub Actions & Jenkins &#x20;
+\- Infrastructure automation and monitoring &#x20;
 
-🔹 **Kubernetes Deployment – Aesthetic Calculator**
+\---
 
-Containerized application deployment and Kubernetes practice.
+\## 🤝 Let's Connect
 
-🔗 [View Project](https://github.com/mullafurqan/Aesthetic-cal-k8s-deployment)
+\- 🔗 GitHub: [https://github.com/mullafurqan](https://github.com/mullafurqan) &#x20;
+\- 💼 LinkedIn: [https://www.linkedin.com/in/furqan-mulla-](https://www.linkedin.com/in/furqan-mulla-)
 
-🔹 **Secure 2-VM Network on Microsoft Azure**
+\---
 
-Hands-on project exploring Azure virtual machines and secure network configuration.
+\## 📌 Career Goals
 
-🔗 [View Project](https://github.com/mullafurqan/Secure-2-VM-Network-on-Microsoft-Azure)
+\- Gain hands-on DevOps industry experience &#x20;
+\- Build scalable cloud-native applications &#x20;
+\- Work on real-world DevOps and cloud projects &#x20;
+\- Grow as a professional DevOps engineer &#x20;
 
-🔹 **DevOps Internship – Elevate Labs**
+\---
 
-Collection of DevOps internship tasks with commit history preserved.
-
-🔗 [View Project](https://github.com/mullafurqan/Devops-Intern-Elevatelabs)
-
-🔹 **Event Management System**
-
-Academic software development project.
-
-🔗 [View Project](https://github.com/mullafurqan/Event-Management-)
-
----
-
-## 📚 Currently Learning
-
-- Advanced AWS Cloud Services
-- Kubernetes Administration and Orchestration
-- Jenkins and CI/CD Automation
-- Terraform and Infrastructure as Code
-- Linux Administration and Networking
-- Cloud Monitoring and Observability
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mullafurqan&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mullafurqan&layout=compact&theme=tokyonight)
-
----
-
-## 🤝 Connect With Me
-
-- 💻 GitHub: [mullafurqan](https://github.com/mullafurqan)
-- 💼 LinkedIn: [Furqan Mulla](https://www.linkedin.com/in/furqan-mulla-)
-
----
-
-## 🎯 Career Goals
-
-- Build expertise in Cloud and DevOps Engineering.
-- Gain experience with real-world cloud infrastructure.
-- Develop reliable and scalable CI/CD pipelines.
-- Improve automation and infrastructure management skills.
-- Contribute to impactful DevOps and Cloud projects.
-
----
-
-⭐ **Thanks for visiting my profile! Feel free to explore my repositories and connect with me.**
+⭐️ \*Feel free to explore my repositories and connect with me!\*
+.this my readme update it
