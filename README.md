@@ -1,83 +1,124 @@
 # Hi 👋, I'm Furqan Mulla
 
-🚀 **DevOps & Cloud Enthusiast | Computer Science Engineering Student**  
-💻 Passionate about automation, cloud technologies, and building scalable systems.
+### 🚀 DevOps & Cloud Engineer | AWS | Linux | Docker | Kubernetes | CI/CD
+
+I'm a Computer Science Engineering graduate passionate about Cloud Computing, DevOps, Infrastructure Automation, and building scalable systems.
+
+Currently gaining hands-on industry experience as a **DevOps Intern at QSpiders**, with previous experience as an **AWS Cloud Intern at F13 Technologies**.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Engineering student  
-- ☁️ Interested in **DevOps, Cloud Computing, and Infrastructure as Code**  
-- 🛠️ Hands-on experience with Linux, Git, Docker, AWS, CI/CD, and Terraform  
-- 📚 Constantly learning and improving my technical skills  
-- 🎯 Aspiring DevOps / Cloud Engineer  
+- 🎓 Bachelor's Degree in Computer Science Engineering (VTU) – CGPA: 8.8
+- ☁️ Focused on Cloud Computing and DevOps Engineering.
+- 💼 Currently working as a DevOps Intern at QSpiders.
+- 🌩️ Previous experience as an AWS Cloud Intern at F13 Technologies.
+- 🐧 Hands-on experience with Linux, Docker, Git, AWS, and CI/CD.
+- ⚙️ Interested in Infrastructure as Code, Containerization, and Automation.
+- 🎯 Aspiring to grow as a Cloud & DevOps Engineer.
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Technical Skills
 
-**Operating Systems**  
+**☁️ Cloud Computing**
+- Amazon Web Services (AWS)
+- EC2, S3, IAM, VPC
+- CloudWatch
+
+**🐧 Operating Systems**
 - Linux (Ubuntu)
+- Windows
 
-**Version Control**  
-- Git, GitHub
+**🐳 Containers & Orchestration**
+- Docker
+- Kubernetes
 
-**Cloud & DevOps**  
-- AWS  
-- Docker  
-- Kubernetes (Basics)  
-- Terraform  
-- CI/CD (GitHub Actions)
+**⚙️ DevOps & Automation**
+- CI/CD Pipelines
+- GitHub Actions
+- Jenkins
+- Terraform
 
-**Programming & Scripting**  
-- Python  
-- Bash  
+**🔧 Version Control**
+- Git
+- GitHub
+
+**💻 Programming & Scripting**
+- Python
+- Bash
 
 ---
 
 ## 📂 Featured Projects
 
-- 🔹 **Event Management System**  
-  https://github.com/mullafurqan/Event-Management-.git  
+🔹 **CI/CD Pipeline with GitHub Actions & Docker**
 
-- 🔹 **DevOps Intern – Elevate Labs**  
-  Consolidated DevOps internship tasks with full commit history preserved  
-  https://github.com/mullafurqan/Devops-Intern-Elevatelabs.git  
+Automated CI/CD workflow using GitHub Actions and Docker.
 
-- 🔹 **Capstone Project**  
-  Academic capstone project showcasing end-to-end development  
-  https://github.com/mullafurqan/Capstone_project.git  
+🔗 [View Project](https://github.com/mullafurqan/CI-CD-Pipeline-with-GitHub-Actions-Docker)
 
-- 🔹 **CI/CD Pipeline with GitHub Actions & Docker**  
-  Automated CI/CD pipeline using GitHub Actions and Docker  
-  https://github.com/mullafurqan/CI-CD-Pipeline-with-GitHub-Actions-Docker.git  
+🔹 **Kubernetes Deployment – Aesthetic Calculator**
 
----
+Containerized application deployment and Kubernetes practice.
 
-## 📈 What I'm Currently Learning
+🔗 [View Project](https://github.com/mullafurqan/Aesthetic-cal-k8s-deployment)
 
-- Advanced AWS services  
-- Kubernetes & container orchestration  
-- CI/CD pipelines with GitHub Actions & Jenkins  
-- Infrastructure automation and monitoring  
+🔹 **Secure 2-VM Network on Microsoft Azure**
 
----
+Hands-on project exploring Azure virtual machines and secure network configuration.
 
-## 🤝 Let's Connect
+🔗 [View Project](https://github.com/mullafurqan/Secure-2-VM-Network-on-Microsoft-Azure)
 
-- 🔗 GitHub: https://github.com/mullafurqan  
-- 💼 LinkedIn: https://www.linkedin.com/in/furqan-mulla-
+🔹 **DevOps Internship – Elevate Labs**
 
----
+Collection of DevOps internship tasks with commit history preserved.
 
-## 📌 Career Goals
+🔗 [View Project](https://github.com/mullafurqan/Devops-Intern-Elevatelabs)
 
-- Gain hands-on DevOps industry experience  
-- Build scalable cloud-native applications  
-- Work on real-world DevOps and cloud projects  
-- Grow as a professional DevOps engineer  
+🔹 **Event Management System**
+
+Academic software development project.
+
+🔗 [View Project](https://github.com/mullafurqan/Event-Management-)
 
 ---
 
-⭐️ *Feel free to explore my repositories and connect with me!*
+## 📚 Currently Learning
+
+- Advanced AWS Cloud Services
+- Kubernetes Administration and Orchestration
+- Jenkins and CI/CD Automation
+- Terraform and Infrastructure as Code
+- Linux Administration and Networking
+- Cloud Monitoring and Observability
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mullafurqan&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mullafurqan&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Connect With Me
+
+- 💻 GitHub: [mullafurqan](https://github.com/mullafurqan)
+- 💼 LinkedIn: [Furqan Mulla](https://www.linkedin.com/in/furqan-mulla-)
+
+---
+
+## 🎯 Career Goals
+
+- Build expertise in Cloud and DevOps Engineering.
+- Gain experience with real-world cloud infrastructure.
+- Develop reliable and scalable CI/CD pipelines.
+- Improve automation and infrastructure management skills.
+- Contribute to impactful DevOps and Cloud projects.
+
+---
+
+⭐ **Thanks for visiting my profile! Feel free to explore my repositories and connect with me.**
